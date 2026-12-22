@@ -1,0 +1,10 @@
+Flask>=3.0
+mysql-connector-python>=9.0
+APScheduler>=3.10,<4
+pandas>=2.2
+numpy>=2.0
+joblib>=1.4
+matplotlib>=3.8
+# Exact version: the saved model (models/risk_model.joblib) was created with this scikit-learn.
+# If you use another version, run  python -m ml.train_compare  once to rebuild the model.
+scikit-learn==1.8.0
