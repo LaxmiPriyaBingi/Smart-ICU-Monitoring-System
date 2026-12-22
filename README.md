@@ -1,7 +1,45 @@
 # Smart ICU Monitoring → AI Healthcare Prediction System
 
-Your original project, upgraded (not rebuilt). Same Flask + MySQL (XAMPP) + HTML stack, same URLs, same login roles.
-**Educational prototype - not clinically validated. Do not use for real medical decisions.**
+Smart ICU Monitoring System
+
+Project Overview
+
+Smart ICU Monitoring System is a machine learning-based healthcare application designed to monitor ICU patient vital signs and predict potential patient health risks.
+
+Objectives
+
+- Monitor important patient vital parameters.
+- Predict patient risk using machine learning.
+- Provide a web-based monitoring dashboard.
+- Support healthcare professionals in patient monitoring.
+
+Technologies Used
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python, Flask
+- Database: MySQL
+- Machine Learning: Python, Scikit-learn, Pandas, NumPy
+
+Key Features
+
+- Patient data management
+- ICU vital signs monitoring
+- Machine learning-based risk prediction
+- Web-based dashboard
+
+System Architecture
+
+Frontend → Flask Backend → Machine Learning Model → MySQL Database → Dashboard
+
+Future Enhancements
+
+- Real-time patient monitoring
+- Improved prediction accuracy
+- Alert notifications
+
+Disclaimer
+
+This is an academic project and is not intended for clinical diagnosis or medical decision-making.
 
 ---------------------------------------------------------------------------------------------------
 
