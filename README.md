@@ -31,6 +31,14 @@ System Architecture
 
 Frontend → Flask Backend → Machine Learning Model → MySQL Database → Dashboard
 
+How to Run
+
+1. Clone this repository.
+2. Install dependencies using "pip install -r requirements.txt".
+3. Configure your local MySQL database.
+4. Run the Flask application.
+5. Open the application in your browser.
+
 Future Enhancements
 
 - Real-time patient monitoring
